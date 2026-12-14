@@ -62,3 +62,7 @@ pytest track-a-data-cli/01-penny-drift
 ```
 
 Inspect the lab's `README.md`, fix the bug in `app.py` without editing `test_solution.py`, and re-run `pytest` until all tests pass.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
