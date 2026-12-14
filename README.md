@@ -1,4 +1,4 @@
-# Python Fix Lab — Practical Python Debugging & Code Repair
+# Python Fix Lab - Practical Python Debugging & Code Repair
 
 20 realistic Python debugging case files across **Data/CLI scripts** and **Backend/API handlers**. No video walkthroughs or syntax drills—just broken code, a bug ticket, and a failing `pytest` suite.
 
